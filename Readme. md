@@ -1,0 +1,54 @@
+# Inventory Management System – Full Stack Demo
+
+A fully deployed full-stack application with CRUD, JWT authentication, search, pagination, and a responsive UI.
+
+---
+
+## 🚀 Live Links
+- Frontend: https://your-frontend.vercel.app
+- Backend API: https://your-backend.onrender.com/api/products/
+- GitHub: https://github.com/your-username/inventory-management-system
+
+---
+
+## 🛠 Tech Stack
+- Backend: Django + Django REST Framework + JWT Auth  
+- Database: PostgreSQL (Supabase)  
+- Frontend: Next.js (React) + Tailwind CSS + Axios  
+- Deployment: Render + Vercel
+
+---
+
+## ✨ Features
+- Create, read, update, delete products (CRUD)  
+- User signup/login with JWT authentication  
+- Search products by name/description  
+- Pagination for large product lists  
+- Responsive and modern Tailwind UI  
+- RESTful APIs fully live and tested
+
+---
+
+## 📌 API Endpoints
+
+| Method | Endpoint | Description |
+| ------ | -------- | ----------- |
+| POST | /api/auth/register/ | User signup |
+| POST | /api/auth/login/ | Login, returns JWT |
+| GET | /api/products/ | List products (paginated) |
+| GET | /api/products/{id}/ | Product details |
+| POST | /api/products/ | Create product |
+| PUT | /api/products/{id}/ | Update product |
+| PATCH | /api/products/{id}/ | Partial update |
+| DELETE | /api/products/{id}/ | Delete product |
+
+---
+
+## ⚙️ Local Setup
+
+### Backend
+```bash
+cd backend
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
